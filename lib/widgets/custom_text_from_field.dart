@@ -15,6 +15,7 @@ class CustomTextFormField extends StatelessWidget {
     this.onFieldSubmitted,
     this.onSaved,
     this.keyboardType,
+    this.textInputType,
   });
   final String hintText;
   final TextEditingController? controller;
@@ -26,7 +27,8 @@ class CustomTextFormField extends StatelessWidget {
   final int? maxLines;
   final void Function(String)? onFieldSubmitted;
   final void Function(String?)? onSaved;
-  final void Function(String)? onChanged;
+  final TextInputType? textInputType;
+  final Function(String?)? onChanged;
   @override
   Widget build(BuildContext context) {
     return TextFormField(
